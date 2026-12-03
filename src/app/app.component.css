@@ -1,0 +1,14 @@
+nav {
+  background-color: #1a3c6e;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  margin-right: 15px;
+}
+
+.activo {
+  font-weight: bold;
+  border-bottom: 2px solid orange;
+}
